@@ -3,11 +3,11 @@
 cask "gryt-chat" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.16.11"
+  version "1.16.12"
   # Two different placeholders because `brew style` rejects identical per-arch
   # checksums, and because a leftover one is then obvious in the published cask.
-  sha256 arm:   "6000fd0f62c7b0ce932b1baa56447ae632eb6b668d0330cf3d26f0abe2aad590",
-         intel: "73d3e26410f827ae93c75e2cfdf76983f03dae3d4432a9456c7449de8dd0f002"
+  sha256 arm:   "1b17aed5154e0e24e56f864fd9c600bf25e14c70f036d81f9dd2b9a684260760",
+         intel: "3382cee0cdc725d0c57da15d1f111a36f1c3d60081e588c58e2aeaf4747a086a"
 
   url "https://github.com/Gryt-chat/gryt/releases/download/v#{version}/Gryt-Chat-#{version}-mac-#{arch}.dmg"
   name "Gryt Chat"
